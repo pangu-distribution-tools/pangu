@@ -3,6 +3,25 @@ name: "f42"
 root: "/var/lib/pangu/f42"   # 环境存放的根目录
 distribution: "fedora-42"
 releasever: "42"
+
+# 仓库配置
 repos:
   fedora:
+    name: "Fedora $releasever - $basearch"
     baseurl: "https://download.fedoraproject.org/pub/fedora/linux/releases/$releasever/Everything/$basearch/os/"
+    enabled: 1
+    gpgcheck: 0  # 开发时可临时禁用，生产环境应该启用
+    
+  fedora-updates:
+    name: "Fedora $releasever - $basearch - Updates"
+    baseurl: "https://download.fedoraproject.org/pub/fedora/linux/updates/$releasever/Everything/$basearch/"
+    enabled: 1
+    gpgcheck: 0
+
+# 额外的包列表（可选）
+packages:
+  - vim
+  - wget
+  - curl
+  - tar
+  - gzip
