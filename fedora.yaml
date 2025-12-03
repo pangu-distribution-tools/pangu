@@ -1,0 +1,8 @@
+# fedora.yaml
+name: "f42"
+root: "/var/lib/pangu/f42"   # 环境存放的根目录
+distribution: "fedora-42"
+releasever: "42"
+repos:
+  fedora:
+    baseurl: "https://download.fedoraproject.org/pub/fedora/linux/releases/$releasever/Everything/$basearch/os/"
