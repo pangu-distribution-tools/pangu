@@ -1,0 +1,17 @@
+# ubuntu.yaml - 使用apt后端
+name: "my-ubuntu-env"
+root: "/var/lib/pangu/ubuntu"
+distribution: "ubuntu-22.04"
+backend: "apt"  # 显式指定后端
+suite: "jammy"
+mirror: "http://archive.ubuntu.com/ubuntu/"
+
+repos:
+  - "deb http://archive.ubuntu.com/ubuntu/ jammy main restricted universe multiverse"
+  - "deb http://archive.ubuntu.com/ubuntu/ jammy-updates main restricted universe multiverse"
+
+packages:
+  - vim
+  - wget
+  - curl
+  - build-essential

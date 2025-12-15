@@ -1,0 +1,10 @@
+# arch.yaml - 使用pacman后端（示例）
+name: "my-arch-env"
+root: "/var/lib/pangu/arch"
+distribution: "arch"
+backend: "pacman"
+
+packages:
+  - base-devel
+  - git
+  - vim
